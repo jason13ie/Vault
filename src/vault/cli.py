@@ -16,6 +16,7 @@ from vault.llm import create_llm
 from vault.memory_manager import MemoryManager
 from vault.models import MemoryType
 from vault.storage import MemoryStore
+from vault.wing.cli import wing as wing_group
 
 console = Console()
 
@@ -372,6 +373,9 @@ def init(ctx: click.Context) -> None:
 
     config.save(config_path)
     console.print(f"\n[green]Config saved![/] Run [bold]vault chat[/] to start.")
+
+
+main.add_command(wing_group)
 
 
 if __name__ == "__main__":
