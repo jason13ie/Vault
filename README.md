@@ -1,5 +1,7 @@
 # Vault
 
+> **ARCHIVED 2026-07-20.** One-off experiment (single commit, 2026-02-04) exploring persistent assistant memory as a SQLite/embeddings Python CLI. The problem it targets is solved in practice by the OpenClaw workspace memory system, which is live and in daily use; nothing references this repo. Kept for reference — the hybrid FTS5 + embedding search design may be worth mining later.
+
 An open-source personal assistant with persistent memory. Vault remembers things about you across conversations, giving your AI assistant long-term context about your life, work, and preferences.
 
 ## Features
